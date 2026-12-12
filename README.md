@@ -116,6 +116,7 @@ Everything here has a real repo or a real product behind it, checked by hand. I 
 - **[Lookspan](https://github.com/JoniMartin27/lookspan)** 🌿 · Local-first, MCP-native observability dashboard for AI agents with trace replay and dataset-driven evals
 - **[tracely](https://github.com/evidentlyai/tracely)** 🌿 · LLM application tracing library based on OpenTelemetry, from the Evidently AI team
 - **[agent-prism](https://github.com/evilmartians/agent-prism)** 🌿 · React components for visualizing AI agent traces, a UI toolkit for building your own trace viewer, from Evil Martians
+- **[NeoMundi](https://neomundi.io/)** 🌿 · Runtime measurement for AI systems and agents with evidence packs that reviewers can verify offline
 - **[agentcanvas](https://github.com/vstorm-co/agentcanvas)** 🌿 · Visualizes Pydantic AI agent workflows from Logfire traces as an interactive HTML diagram
 - **[llm-traces (Grafana plugin)](https://github.com/agoda-com/llm-traces)** 🌿 · Grafana app plugin for visualizing LLM traces in Tempo, prompts, completions, tool calls and token usage, supports OpenInference and OTel GenAI conventions, from Agoda
 - **[agent-trace](https://github.com/Siddhant-K-code/agent-trace)** 🌿 · Observability for AI agents that shows what your agent did, why it cost that much, and what to fix
