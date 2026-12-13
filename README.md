@@ -107,6 +107,7 @@ Everything here has a real repo or a real product behind it, checked by hand. I 
 <a id="agent-coding-agent-observability"></a>
 ## 🤖 Agent & Coding-Agent Observability
 
+- **[llmtap](https://github.com/AshishAgrawal101/llmtap)** 🌿 · Compares consecutive agent requests locally to show where a prompt changed or which MCP tool moved when cache reads dropped
 - **[CloudDetail/apo](https://github.com/CloudDetail/apo)** 🌿 · OpenTelemetry plus eBPF observability platform that uses an LLM to automate root-cause analysis and troubleshooting, self-hosted, Go
 - **[databuff](https://github.com/databufflabs/databuff)** 🌿 · AI-native OpenTelemetry APM with multi-agent root-cause analysis across traces, metrics and service topology, self-hosted, Java
 - **[radicalbit AI Monitoring](https://github.com/radicalbit/radicalbit-ai-monitoring)** 🌿 · Self-hosted platform for monitoring AI models and LLMs in production, drift, data quality and model metrics
@@ -188,4 +189,4 @@ Everything here has a real repo or a real product behind it, checked by hand. I 
 
 ---
 
-*Last audited 2026-07-22 · 107 items · [Submit an entry](contributing.md)*
+*Last audited 2026-07-22 · 108 items · [Submit an entry](contributing.md)*
