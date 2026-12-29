@@ -147,6 +147,7 @@ Everything here has a real repo or a real product behind it, checked by hand. I 
 - **[Azure OpenAI Logger](https://github.com/aavetis/azure-openai-logger)** 🌿 · Logging for Azure OpenAI via an API Management proxy routed into Application Insights, keeps telemetry inside your own Azure subscription
 - **[openai-agents-tracing](https://github.com/yusuf-eren/openai-agents-tracing)** 🌿 · Open source tracing dashboard for the OpenAI Agents SDK, including costs and usage
 - **[costclaw-telemetry](https://github.com/Aperturesurvivor/costclaw-telemetry)** 🌿 · Free real-time LLM cost tracking and dashboard for OpenClaw agents, installs in about a minute
+- **[Verdictan](https://verdictan.com/platform/spend)** 🌿 · Self-hosted gateway that tracks estimated cost and token usage by model, team, agent or API token
 
 <a id="language-framework-sdks"></a>
 ## 🧩 Language & Framework SDKs
