@@ -103,6 +103,7 @@ Everything here has a real repo or a real product behind it, checked by hand. I 
 - **[loongsuite-js](https://github.com/alibaba/loongsuite-js)** 🌿 · OpenTelemetry instrumentation plugins for JavaScript coding agents (Claude Code, OpenClaw), collecting traces and tool calls, from Alibaba
 - **[openllmtelemetry](https://github.com/whylabs/openllmtelemetry)** 🌿 · Open LLM telemetry package from WhyLabs for capturing LLM app metrics via OpenTelemetry
 - **[opentelemetry-instrumentation-ruby_llm](https://github.com/thoughtbot/opentelemetry-instrumentation-ruby_llm)** 🌿 · OpenTelemetry instrumentation for the RubyLLM gem, from thoughtbot, fills a real gap in the Ruby ecosystem
+- **[otel-scrub](https://github.com/vovanmix-oss/otel-scrub)** 🌿 · Zero-dependency deterministic, reversible AES-256-GCM vault-backed PII and secret scrubber for LLM prompts, MCP payloads, and OpenTelemetry gen_ai.* traces
 
 <a id="agent-coding-agent-observability"></a>
 ## 🤖 Agent & Coding-Agent Observability
